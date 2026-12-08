@@ -13,6 +13,7 @@ My research interests lie in **computer vision**, with a focus on 3D generation 
 
 ## News
 
+- **2026.11** [Direct3D-V3](/publication/2026-11-19-direct3d-v3) paper, code, and models released (**SIGGRAPH Asia 2026**)
 - **2026.01** One paper accepted to **ICLR 2026** (Anime-Ready)
 - **2025.09** One paper accepted to **NeurIPS 2025** (Direct3D-S2)
 - **2025.01** One paper accepted to **ICLR 2025** (Text-to-3D Character Generation)
@@ -30,6 +31,10 @@ My research interests lie in **computer vision**, with a focus on 3D generation 
 ## Selected Publications
 
 For a full list, see [Publications](/publications/).
+
+**[Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain](/publication/2026-11-19-direct3d-v3)**\
+Shuang Wu, **Jiachen Qian**, Youtian Lin, Feihu Zhang, Philip Torr, Yao Yao, Xun Cao\
+*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*
 
 **Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling**  
 **Jiachen Qian**, Hongye Yang, Youtian Lin, Tianhao Zhao, Feihu Zhang, Yao Yao, Hengshuang Zhao  
